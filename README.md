@@ -26,3 +26,8 @@ Built by `scripts/build-studio-sounds.mjs` and `scripts/build-studio-machines.mj
 
 Everything here other than the Salamander Grand Piano is dedicated to the public domain under
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). These sounds are not for sale.
+
+## Sound effects
+
+`sfx/v1/` holds the Studio's SOUNDS library of one-shots and loopable textures, all CC0. See
+[sfx/README.md](sfx/README.md) for each sound's maker.
