@@ -26,3 +26,10 @@ Built by `scripts/build-studio-sounds.mjs` and `scripts/build-studio-machines.mj
 
 Everything here other than the Salamander Grand Piano is dedicated to the public domain under
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). These sounds are not for sale.
+
+## Cozy loop places
+
+`loops/v1/` holds stills of SYOTOS places for the video editor's ☾ cozy loops: `<place>.jpg` (1920×1080,
+or 1080×1920 for the golf ones) and a `<place>-s.jpg` thumbnail each. They are captures of the SYOTOS
+games themselves (SLEIGHRUN, Snowman Peak's Great Hall, the Garden of the Gods, the Golfrage room, the
+Silo, Nevel Meade and the putt putt course).
